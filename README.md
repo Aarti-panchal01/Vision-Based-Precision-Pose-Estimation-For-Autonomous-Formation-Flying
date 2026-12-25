@@ -319,3 +319,21 @@ Compared with the original paper:
 - Observation noise is included.
 - Flight dynamics are simplified.
 - The ANN uses `sklearn`'s `MLPClassifier`.
+
+---
+
+# Why We Built It
+
+This was our machine learning course project. We wanted to take a published result and see if we could rebuild it from the paper.
+
+# What We Learned
+
+- Copying a result is hard. Our network picked the exact pose 29.0% of the time, against 54% in the paper.
+- A weak first guess can still be useful. Adding the particle filter brought the position error from about 7.3 m to 0.4 m in our simulator.
+- A simpler simulator makes the numbers hard to compare with the paper, so we list the differences above.
+
+# With More Time
+
+- Render a full aircraft model instead of 14 points.
+- Detect the points in real images.
+- Train on more data to close the gap with the paper.
